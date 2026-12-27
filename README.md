@@ -1,12 +1,12 @@
-# Hi 👋, I'm Ganesh Kumar Reddy Yenuga
+# Hi , I'm Ganesh Kumar Reddy Yenuga
 
-### 🚀 Aspiring DevOps & Cloud Engineer | Linux Administrator | Cloud Infrastructure
+### Aspiring DevOps & Cloud Engineer | Linux Administrator | Cloud Infrastructure
 
 I'm an aspiring DevOps and Cloud Engineer passionate about Linux administration, cloud infrastructure, automation, and CI/CD pipelines. I enjoy building hands-on projects, troubleshooting infrastructure issues, and learning tools that help automate software deployment and improve system reliability.
 
  **Career Goal:** To start my career as a DevOps Engineer, Cloud Engineer, or Junior Linux Support Engineer.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Operating Systems
 
